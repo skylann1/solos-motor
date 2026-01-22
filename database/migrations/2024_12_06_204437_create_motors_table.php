@@ -17,7 +17,7 @@ return new class extends Migration
             $table->string('nip');
             $table->string('tipe_motor');
             $table->string('merek_motor');
-            $table->text('keluhan');
+            // $table->text('keluhan');
             $table->integer('tahun_motor');
             $table->timestamps();
         });

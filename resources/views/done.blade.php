@@ -27,7 +27,7 @@
 
 
     <!-- Header -->
-    <nav class="bg-orange-600 shadow-lg w-full">
+    <nav class="bg-indigo-600 shadow-lg w-full">
         <div class="container mx-auto px-4 py-4 flex justify-center">
             <h1 class="text-3xl font-bold text-white">Reservasi Berhasil</h1>
         </div>
@@ -35,14 +35,14 @@
 
     <!-- Konten Utama -->
     <main class="flex-grow flex items-center justify-center p-4">
-        <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-orange-500 w-full max-w-md">
-            <h2 class="text-2xl font-bold mb-4 text-orange-600 text-center">Reservasi Anda Telah Berhasil!</h2>
+        <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-indigo-500 w-full max-w-md">
+            <h2 class="text-2xl font-bold mb-4 text-indigo-600 text-center">Reservasi Anda Telah Berhasil!</h2>
             <p class="text-gray-700 mb-6 text-center">Terima kasih telah melakukan reservasi. Kami akan segera menghubungi Anda untuk proses selanjutnya.</p>
             
             <!-- Tombol Kembali -->
             <div class="flex justify-center">
                 <a href="{{ route('index') }}" 
-                   class="bg-orange-500 hover:bg-orange-600 text-white font-semibold py-2 px-6 rounded-lg shadow-lg transition transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-orange-300"
+                   class="bg-indigo-500 hover:bg-indigo-600 text-white font-semibold py-2 px-6 rounded-lg shadow-lg transition transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-indigo-300"
                    id="backButton"
                    aria-label="Kembali ke Halaman Utama">
                     Kembali ke Halaman Utama
@@ -52,7 +52,7 @@
     </main>
 
     <!-- Footer -->
-    <footer class="py-5 bg-orange-600 w-full">
+    <footer class="py-5 bg-indigo-600 w-full">
         <div class="container mx-auto">
             <p class="text-white text-sm font-semibold text-center">© 2024 SOLO MOTOR - All Rights Reserved.</p>
         </div>

@@ -31,7 +31,7 @@
     @endif
 
     <!-- Header -->
-    <nav class="bg-orange-600 shadow-lg">
+    <nav class="bg-indigo-600 shadow-lg">
         <div class="container mx-auto px-4 py-4 flex justify-center">
             <h1 class="text-2xl font-bold text-white">Data Pelanggan</h1>
         </div>
@@ -39,8 +39,8 @@
 
     <!-- Konten Utama -->
     <main class="flex-grow container mx-auto p-4 md:p-8 flex items-center justify-center">
-        <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-orange-500 w-full max-w-4xl">
-            <h2 class="text-3xl font-bold mb-6 text-orange-600">Data Pelanggan</h2>
+        <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-indigo-500 w-full max-w-4xl">
+            <h2 class="text-3xl font-bold mb-6 text-indigo-600">Data Pelanggan</h2>
             <form action="{{ route('costumer.store') }}" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-6" id="pelangganForm">
                 @csrf
 
@@ -48,7 +48,7 @@
                 <div>
                     <label class="block text-gray-800 font-semibold mb-2" for="nama">Nama</label>
                     <input 
-                        class="border border-gray-300 rounded-lg px-4 py-3 w-full focus:border-orange-500 focus:ring-2 focus:ring-orange-300 transition duration-200" 
+                        class="border border-gray-300 rounded-lg px-4 py-3 w-full focus:border-indigo-500 focus:ring-2 focus:ring-indigo-300 transition duration-200" 
                         type="text" 
                         id="nama" 
                         name="nama" 
@@ -61,9 +61,9 @@
                     @enderror
                 </div>
 
-                <!-- NIP -->
-                <div>
-                    <label class="block text-gray-800 font-semibold mb-2" for="nip">NIP</label>
+                <!-- No STNK -->
+                {{-- <div>
+                    <label class="block text-gray-800 font-semibold mb-2" for="nip">No STNK</label>
                     <input 
                         class="border border-gray-300 rounded-lg px-4 py-3 w-full bg-gray-100 cursor-not-allowed" 
                         type="text" 
@@ -77,13 +77,13 @@
                     @error('nip')
                         <div id="nip-error" class="text-red-500 text-sm mt-1">{{ $message }}</div>
                     @enderror
-                </div>
+                </div> --}}
 
                 <!-- Alamat -->
                 <div class="md:col-span-2">
                     <label class="block text-gray-800 font-semibold mb-2" for="alamat">Alamat</label>
                     <textarea 
-                        class="border border-gray-300 rounded-lg px-4 py-3 w-full focus:border-orange-500 focus:ring-2 focus:ring-orange-300 transition duration-200" 
+                        class="border border-gray-300 rounded-lg px-4 py-3 w-full focus:border-indigo-500 focus:ring-2 focus:ring-indigo-300 transition duration-200" 
                         id="alamat" 
                         name="alamat" 
                         rows="4" 
@@ -100,7 +100,7 @@
                 <div>
                     <label class="block text-gray-800 font-semibold mb-2" for="telepon">No. Telepon</label>
                     <input 
-                        class="border border-gray-300 rounded-lg px-4 py-3 w-full focus:border-orange-500 focus:ring-2 focus:ring-orange-300 transition duration-200" 
+                        class="border border-gray-300 rounded-lg px-4 py-3 w-full focus:border-indigo-500 focus:ring-2 focus:ring-indigo-300 transition duration-200" 
                         type="tel" 
                         id="telepon" 
                         name="telepon" 
@@ -117,7 +117,7 @@
                 <div>
                     <label class="block text-gray-800 font-semibold mb-2" for="email">Email</label>
                     <input 
-                        class="border border-gray-300 rounded-lg px-4 py-3 w-full focus:border-orange-500 focus:ring-2 focus:ring-orange-300 transition duration-200" 
+                        class="border border-gray-300 rounded-lg px-4 py-3 w-full focus:border-indigo-500 focus:ring-2 focus:ring-indigo-300 transition duration-200" 
                         type="email" 
                         id="email" 
                         name="email" 
@@ -139,7 +139,7 @@
                     <!-- Tombol Save & Send -->
                     <button 
                         type="submit" 
-                        class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-lg shadow-lg transition duration-200 focus:outline-none focus:ring-2 focus:ring-orange-300" 
+                        class="bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-3 px-6 rounded-lg shadow-lg transition duration-200 focus:outline-none focus:ring-2 focus:ring-indigo-300" 
                         id="confirmPelangganSubmit"
                         aria-label="Save and Send Data Pelanggan"
                     >
@@ -151,7 +151,7 @@
     </main>
 
     <!-- Footer -->
-    <footer class="py-5 bg-orange-600">
+    <footer class="py-5 bg-indigo-600">
         <div class="container mx-auto">
             <p class="text-white text-center font-bold">© 2024 SOLO MOTOR - All Rights Reserved.</p>
         </div>

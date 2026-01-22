@@ -21,6 +21,13 @@ class CostumerResource extends Resource
     protected static ?string $navigationLabel = 'Data Costumer';
     protected static ?string $navigationGroup = 'Manajemen Data';
 
+    protected static string $resource = CostumerResource::class;
+
+    public static function canCreate(): bool
+    {
+        return false;
+    }
+
     public static function form(Forms\Form $form): Forms\Form
     {
         return $form
@@ -39,7 +46,7 @@ class CostumerResource extends Resource
         return $table
             ->columns([
                 TextColumn::make('nama')->sortable()->searchable(),
-                TextColumn::make('nip')->sortable()->searchable(),
+                TextColumn::make('nip')->sortable()->searchable()->label('nomor STNK'),
                 TextColumn::make('alamat')->limit(50),
                 TextColumn::make('telepon'),
                 TextColumn::make('email'),

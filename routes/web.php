@@ -32,6 +32,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\IndexController;
 use App\Http\Controllers\MotorController;
 use App\Http\Controllers\CostumerController;
+use App\Http\Controllers\ContactController;
 
 // Grouping dengan middleware page.sequence
 Route::middleware('page.sequence')->group(function () {
@@ -48,3 +49,29 @@ Route::post('/motor/store', [MotorController::class, 'store'])->name('motor.stor
 
 // Rute untuk halaman done (sukses)
 Route::view('/done', 'done')->name('done');
+
+
+route::get('/login', function () {
+    return view('auth.login');
+})->name('login');
+
+route::get('/register', function () {
+    return view('auth.register');
+})->name('register');
+
+route::get('/informasikami', function () {
+    return view('informasi');
+})->name('informasi');
+
+route::get("/kontak", function () {
+    return view('kontak');
+})->name('kontak');
+
+//API Google 
+Route::get('/auth/redirect', [CostumerController::class, 'redirect'])->name('auth.redirect');
+Route::get('/auth/redirect', [CostumerController::class, 'redirect'])->name('auth.redirect');
+Route::get('/auth/google/callback', [CostumerController::class, 'callback'])->name('auth.callback');
+// Logout 
+Route::post('/logout', [CostumerController::class, 'logout'])->name('logout');
+
+Route::post('/kontak', [ContactController::class, 'store'])->name('kontak.store');
